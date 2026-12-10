@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Kobus Steyn — building useful things</title><desc id="desc">A dark navy banner with a warm orange sunrise and architectural grid.</desc>
+<rect width="1200" height="360" rx="22" fill="#101c2b"/>
+<path d="M0 286H1200M0 320H1200M790 0V360M890 0V360M990 0V360M1090 0V360" stroke="#2b3d4e" stroke-width="1"/>
+<circle cx="1010" cy="146" r="93" fill="#f3a65b"/><path d="M866 247 955 161l65 62 54-54 126 113v78H866z" fill="#263b4d"/><path d="M790 292 891 207l81 67 45-36 125 122H790z" fill="#1b2e3f"/>
+<rect x="64" y="53" width="92" height="5" rx="2.5" fill="#f3a65b"/>
+<text x="64" y="117" fill="#a9bdc9" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">HELLO, I'M</text>
+<text x="60" y="190" fill="#f8f5ee" font-family="Arial, sans-serif" font-size="72" font-weight="700">Kobus Steyn.</text>
+<text x="64" y="237" fill="#d2dce0" font-family="Arial, sans-serif" font-size="25">Building useful things, one idea at a time.</text>
+<text x="64" y="307" fill="#f3a65b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">SOFTWARE  /  PRACTICAL TOOLS  /  WEB</text>
+</svg>
