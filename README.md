@@ -1,34 +1,39 @@
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Kobus Steyn — building useful things, one idea at a time." />
   <br />
-  <a href="https://github.com/kobussteynn?tab=repositories"><strong>Explore my repositories →</strong></a>
+  <strong>Practical software · Thoughtful experiences · Always building</strong>
+  <br /><br />
+  <a href="#selected-projects">Explore the work ↓</a> &nbsp; · &nbsp;
+  <a href="https://github.com/kobussteynn?tab=repositories">All repositories ↗</a>
 </div>
 
 <br />
 
-### A little about my work
+### Hello, I'm Kobus.
 
 I enjoy turning ideas into practical software. My public projects span study planning, web experiences and tools for exploring maps.
 
-<table>
-<tr>
-<td width="33%" valign="top"><h3>01 / PLAN</h3><strong>Make time useful</strong><br /><br />A study planner that fits sessions around deadlines and daily activities.</td>
-<td width="33%" valign="top"><h3>02 / EXPLORE</h3><strong>Make maps personal</strong><br /><br />A local map companion with saved routes, notes and a desktop app.</td>
-<td width="33%" valign="top"><h3>03 / BUILD</h3><strong>Make ideas tangible</strong><br /><br />Web projects built with modern tools and a focus on practical use.</td>
-</tr>
-</table>
-
 ### Selected projects
 
-| Project | What you'll find |
+<div align="center">
+<a href="https://github.com/kobussteynn/smart-study-ai"><img src="./assets/study.svg" width="32%" alt="StudySmart AI — a smarter way to plan study" /></a>
+<a href="https://github.com/kobussteynn/gzw-local-map"><img src="./assets/map.svg" width="32%" alt="GZW Tac Map — routes, notes and local maps" /></a>
+<a href="https://github.com/kobussteynn/Buildko_Website"><img src="./assets/build.svg" width="32%" alt="Buildko Website — a modern web experience" /></a>
+</div>
+
+| Project | The idea |
 | :--- | :--- |
 | [**StudySmart AI** ↗](https://github.com/kobussteynn/smart-study-ai) | A team-built study planner with a React Native app and FastAPI backend. My work covered the calendar, backend, storage and hosting. |
 | [**GZW Tac Map mirror** ↗](https://github.com/kobussteynn/gzw-local-map) | A local companion to the public GZW Tac Map, with route planning, notes, caching and a Windows desktop app. |
 | [**Buildko Website** ↗](https://github.com/kobussteynn/Buildko_Website) | A website project using React and Vite. |
 
-### Tools in these projects
+### What I work with
 
-`Python`  ·  `FastAPI`  ·  `React Native`  ·  `React`  ·  `JavaScript`  ·  `Electron`
+`Python` · `FastAPI` · `React Native` · `React` · `JavaScript` · `Electron`
+
+### Activity
+
+My contribution graph and recent activity appear below on this profile. You can also [explore my repositories](https://github.com/kobussteynn?tab=repositories).
 
 ---
 
