@@ -1,42 +1,23 @@
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Kobus Steyn — building useful things, one idea at a time." />
-  <br />
-  <strong>Practical software · Thoughtful experiences · Always building</strong>
-  <br /><br />
-  <a href="#selected-projects">Explore the work ↓</a> &nbsp; · &nbsp;
-  <a href="https://github.com/kobussteynn?tab=repositories">All repositories ↗</a>
 </div>
 
 <br />
 
-### Hello, I'm Kobus.
-
-I enjoy turning ideas into practical software. My public projects span study planning, web experiences and tools for exploring maps.
-
-### Selected projects
+## Contribution calendar
 
 <div align="center">
-<a href="https://github.com/kobussteynn/smart-study-ai"><img src="./assets/study.svg" width="32%" alt="StudySmart AI — a smarter way to plan study" /></a>
-<a href="https://github.com/kobussteynn/gzw-local-map"><img src="./assets/map.svg" width="32%" alt="GZW Tac Map — routes, notes and local maps" /></a>
-<a href="https://github.com/kobussteynn/Buildko_Website"><img src="./assets/build.svg" width="32%" alt="Buildko Website — a modern web experience" /></a>
+  <a href="https://github.com/kobussteynn">
+    <img src="https://ghchart.rshah.org/f3a65b/kobussteynn" width="100%" alt="Kobus Steyn's GitHub contribution calendar" />
+  </a>
 </div>
 
-| Project | The idea |
-| :--- | :--- |
-| [**StudySmart AI** ↗](https://github.com/kobussteynn/smart-study-ai) | A team-built study planner with a React Native app and FastAPI backend. My work covered the calendar, backend, storage and hosting. |
-| [**GZW Tac Map mirror** ↗](https://github.com/kobussteynn/gzw-local-map) | A local companion to the public GZW Tac Map, with route planning, notes, caching and a Windows desktop app. |
-| [**Buildko Website** ↗](https://github.com/kobussteynn/Buildko_Website) | A website project using React and Vite. |
+<br />
 
-### What I work with
-
-`Python` · `FastAPI` · `React Native` · `React` · `JavaScript` · `Electron`
-
-### Activity
-
-My contribution graph and recent activity appear below on this profile. You can also [explore my repositories](https://github.com/kobussteynn?tab=repositories).
-
----
+## The work, in numbers
 
 <div align="center">
-  <sub>Thanks for stopping by · <a href="https://github.com/kobussteynn?tab=repositories">See more on GitHub</a></sub>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kobussteynn&amp;background=101C2B&amp;border=304354&amp;stroke=304354&amp;ring=F3A65B&amp;fire=F3A65B&amp;currStreakLabel=F3A65B&amp;sideLabels=D2DCE0&amp;dates=A9BDC9&amp;currStreakNum=F8F5EE&amp;sideNums=F8F5EE" width="100%" alt="GitHub contributions, current streak and longest streak" />
+  <br /><br />
+  <sub>Live contribution data · Updates depend on GitHub's public contribution settings</sub>
 </div>
